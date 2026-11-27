@@ -1,0 +1,22 @@
+{
+  "objectives": [
+    "makespan",
+    "imbalance",
+    "cost"
+  ],
+  "lower": [
+    73.43434343434343,
+    0.0,
+    6543.0
+  ],
+  "upper": [
+    231.0,
+    115.5,
+    15994.0
+  ],
+  "hypervolume_reference": [
+    1.05,
+    1.05,
+    1.05
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "population": 64,
+  "batches": 120,
+  "crossover_probability": 0.8,
+  "mutation_probability": 0.5,
+  "swap_probability": 0.5,
+  "first_seed": 100,
+  "runs": 20,
+  "weights": [
+    [0.8, 0.1, 0.1],
+    [0.1, 0.8, 0.1],
+    [0.1, 0.1, 0.8],
+    [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]
+  ]
+}
